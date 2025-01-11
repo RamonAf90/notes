@@ -1,1 +1,2 @@
-# notes\nGroup task 2 in sprint kood/Sisu
+# notes
+Group task 2 in sprint kood/Sisu
